@@ -741,6 +741,7 @@ google_flood_forecast v0.1.0-828dfc5.2  -&gt;  ❌ FAIL (VIOLATION)  [2/6 probes
 "cfe":{"mass":[1,1],"energy":[0,0],"momentum":[0,0]},
 "cwatm":{"mass":[22,25],"energy":[0,1],"momentum":[1,1]},
 "dhbv2":{"mass":[18,23],"energy":[1,1],"momentum":[1,1]},
+"exphydro":{"mass":[23,24],"energy":[1,1],"momentum":[0,0]},
 "flex_lumped":{"mass":[23,23],"energy":[1,1],"momentum":[6,6]},
 "flex_topo":{"mass":[23,23],"energy":[1,1],"momentum":[5,5]},
 "google_flood_forecast":{"mass":[6,14],"energy":[0,0],"momentum":[0,0]},
@@ -955,6 +956,7 @@ en: {
 <tr><td class="mono">noahmp</td><td>submitted</td><td>Noah-MP v5.2.1, the land scheme of the National Water Model and WRF. One 86400 s step stops upstream's checks, so a daily row is held flat over 24 hourly solver steps.</td><td>23 / 31</td><td><span class="tag violation">FAIL (VIOLATION)</span></td></tr>
 <tr><td class="mono">rvic</td><td>submitted</td><td>RVIC 1.1.1, the Lohmann routing model: a fixed impulse response convolved with the inflow.</td><td>2 / 3</td><td><span class="tag violation">FAIL (VIOLATION)</span></td></tr>
 <tr><td class="mono">mizuroute</td><td>submitted</td><td>mizuRoute v3.1.1, ESCOMP's stand-alone river routing model, on its diffusive-wave scheme.</td><td>2 / 3</td><td><span class="tag violation">FAIL (VIOLATION)</span></td></tr>
+<tr><td class="mono">exphydro</td><td>submitted</td><td>EXP-HYDRO, a lumped conceptual model with a snow store and a soil store, from Sopan Patil's Python code at commit b4d29bf.</td><td>24 / 25</td><td><span class="tag violation">FAIL (VIOLATION)</span></td></tr>
 <tr><td class="mono">flex_lumped</td><td>physical</td><td>Lumped FLEX/HBV from chrimerss/HydrologicModels: interception, beta-partitioned soil, fast and slow reservoirs, a geometry-aware lag.</td><td>30 / 30</td><td><span class="tag merged">PASS</span></td></tr>
 <tr><td class="mono">flex_topo</td><td>physical</td><td>FLEX-Topo: plateau, hillslope and wetland units on the Wark catchment's real fractions, sharing one groundwater store.</td><td>29 / 29</td><td><span class="tag merged">PASS</span></td></tr>
 <tr><td class="mono">sacsma_snow17</td><td>physical</td><td>The NWS operational SAC-SMA with Snow-17 and a gamma unit hydrograph, ported from the legacy Fortran and checked against it.</td><td>30 / 30</td><td><span class="tag merged">PASS</span></td></tr>
@@ -1247,6 +1249,7 @@ es: {
 <tr><td class="mono">noahmp</td><td>enviado</td><td>Noah-MP v5.2.1, el esquema de superficie del National Water Model y WRF. Un paso de 86400 s detiene las comprobaciones del propio modelo, por lo que cada fila diaria se mantiene constante durante 24 pasos horarios del solucionador.</td><td>23 / 31</td><td><span class="tag violation">FALLA (VIOLACIÓN)</span></td></tr>
 <tr><td class="mono">rvic</td><td>enviado</td><td>RVIC 1.1.1, el modelo de tránsito de Lohmann: una respuesta impulsiva fija convolucionada con el caudal de entrada.</td><td>2 / 3</td><td><span class="tag violation">FALLA (VIOLACIÓN)</span></td></tr>
 <tr><td class="mono">mizuroute</td><td>enviado</td><td>mizuRoute v3.1.1, el modelo independiente de tránsito fluvial de ESCOMP, con su esquema de onda difusiva.</td><td>2 / 3</td><td><span class="tag violation">FALLA (VIOLACIÓN)</span></td></tr>
+<tr><td class="mono">exphydro</td><td>enviado</td><td>EXP-HYDRO, un modelo conceptual agregado con un almacén de nieve y un almacén de suelo, del código Python de Sopan Patil en el commit b4d29bf.</td><td>24 / 25</td><td><span class="tag violation">FALLA (VIOLACIÓN)</span></td></tr>
 <tr><td class="mono">flex_lumped</td><td>físico</td><td>FLEX/HBV agregado de chrimerss/HydrologicModels: intercepción, suelo con partición beta, embalses rápido y lento, un retardo basado en la geometría.</td><td>30 / 30</td><td><span class="tag merged">PASA</span></td></tr>
 <tr><td class="mono">flex_topo</td><td>físico</td><td>FLEX-Topo: unidades de meseta, ladera y humedal con las fracciones reales de la cuenca Wark, un solo almacén subterráneo.</td><td>29 / 29</td><td><span class="tag merged">PASA</span></td></tr>
 <tr><td class="mono">sacsma_snow17</td><td>físico</td><td>El SAC-SMA operativo del NWS con Snow-17 y un hidrograma unitario gamma, portado del Fortran heredado y verificado contra él.</td><td>30 / 30</td><td><span class="tag merged">PASA</span></td></tr>
@@ -1539,6 +1542,7 @@ zh: {
 <tr><td class="mono">noahmp</td><td>提交模型</td><td>Noah-MP v5.2.1，美国国家水模型与 WRF 的陆面方案。86400 秒的单步会触发模型自身的检查而中止，因此每个日尺度行在 24 个小时求解步内保持不变。</td><td>23 / 31</td><td><span class="tag violation">未通过（违反）</span></td></tr>
 <tr><td class="mono">rvic</td><td>提交模型</td><td>RVIC 1.1.1，Lohmann 汇流模型：固定脉冲响应与入流卷积。</td><td>2 / 3</td><td><span class="tag violation">未通过（违反）</span></td></tr>
 <tr><td class="mono">mizuroute</td><td>提交模型</td><td>mizuRoute v3.1.1，ESCOMP 的独立河道汇流模型，使用扩散波方案。</td><td>2 / 3</td><td><span class="tag violation">未通过（违反）</span></td></tr>
+<tr><td class="mono">exphydro</td><td>提交模型</td><td>EXP-HYDRO，集总概念模型，包含积雪蓄水和土壤蓄水，来自 Sopan Patil 的 Python 代码（提交 b4d29bf）。</td><td>24 / 25</td><td><span class="tag violation">未通过（违反）</span></td></tr>
 <tr><td class="mono">flex_lumped</td><td>物理模型</td><td>来自 chrimerss/HydrologicModels 的集总 FLEX/HBV：截留、beta 分配的土壤、快慢水库与基于几何的滞时。</td><td>30 / 30</td><td><span class="tag merged">通过</span></td></tr>
 <tr><td class="mono">flex_topo</td><td>物理模型</td><td>FLEX-Topo：台地、坡地与湿地单元按 Wark 流域的真实面积比共享一个地下水库。</td><td>29 / 29</td><td><span class="tag merged">通过</span></td></tr>
 <tr><td class="mono">sacsma_snow17</td><td>物理模型</td><td>美国国家气象局业务用 SAC-SMA + Snow-17 + 伽马单位线，由遗留 Fortran 移植并与之比对。</td><td>30 / 30</td><td><span class="tag merged">通过</span></td></tr>
